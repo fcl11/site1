@@ -1,1 +1,120 @@
-<!DOCTYPE html><html><head><title>Hello from Droply</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#f9f9f9;display:grid;place-items:center;min-height:100vh}h1{font-size:3rem;font-weight:800;color:#111}p{margin-top:12px;color:#666;font-size:1.1rem}</style></head><body><h1>Hello 👋</h1><p>Deployed with Droply</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site One</title>
+    <meta
+      name="description"
+      content="A crisp multi-page static site with a bold hero, featured work, and clear navigation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">Site One</a>
+        <nav class="nav">
+          <a href="index.html" class="active">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Simple static site</p>
+            <h1>Modern pages, fast load, and no boring defaults.</h1>
+            <p class="hero-text">
+              Site One is a clean multi-page template for a small studio, founder,
+              or product splash site. Everything here is plain HTML and CSS, but it
+              still feels considered.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="work.html">See the work</a>
+              <a class="button button-secondary" href="about.html">Why this layout</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="metric">
+              <span>Launch speed</span>
+              <strong>1 file deploy</strong>
+            </div>
+            <div class="metric">
+              <span>Page count</span>
+              <strong>4 linked pages</strong>
+            </div>
+            <div class="metric">
+              <span>Visual style</span>
+              <strong>Soft editorial</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-grid">
+          <article class="panel">
+            <p class="eyebrow">Featured</p>
+            <h2>Built to feel polished right away.</h2>
+            <p>
+              Use this as a base for a personal site, lightweight agency page, or
+              early product launch. The structure is simple enough to edit quickly.
+            </p>
+          </article>
+
+          <article class="panel accent-panel">
+            <p class="eyebrow">What you get</p>
+            <ul class="feature-list">
+              <li>Responsive header with shared navigation</li>
+              <li>Dedicated About, Work, and Contact pages</li>
+              <li>Reusable cards, buttons, and typography</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="showcase">
+          <div class="showcase-head">
+            <p class="eyebrow">Preview</p>
+            <h2>A tiny site map with room to grow.</h2>
+          </div>
+          <div class="cards">
+            <a class="card-link" href="work.html">
+              <article class="card">
+                <span class="card-kicker">Work</span>
+                <h3>Selected projects</h3>
+                <p>Three clean project highlights with short descriptions.</p>
+              </article>
+            </a>
+            <a class="card-link" href="about.html">
+              <article class="card">
+                <span class="card-kicker">About</span>
+                <h3>Story and process</h3>
+                <p>Explain what you do and how you think in one solid page.</p>
+              </article>
+            </a>
+            <a class="card-link" href="contact.html">
+              <article class="card">
+                <span class="card-kicker">Contact</span>
+                <h3>Simple call to action</h3>
+                <p>Guide visitors toward email, socials, or your next step.</p>
+              </article>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Site One</span>
+        <span>Static, clean, and ready to customize.</span>
+      </footer>
+    </div>
+  </body>
+</html>
